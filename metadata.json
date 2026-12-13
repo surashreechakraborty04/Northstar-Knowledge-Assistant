@@ -1,0 +1,6 @@
+{
+  "name": "Northstar Knowledge Assistant",
+  "description": "Enterprise AI Knowledge Assistant and 20-document policy management workspace for Northstar Solutions with conflict detection, source citations, 50-case evaluation suite, error log, and project deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
