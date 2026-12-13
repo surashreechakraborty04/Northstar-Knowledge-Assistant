@@ -2,7 +2,7 @@
 
 An enterprise policy portal and grounded AI knowledge assistant built for **Northstar Solutions** (fictional 100-employee B2B operations and technology consultancy). The application centralizes **20 versioned company policy documents** across four departments, cites exact document sources, detects intentional cross-document contradictions side by side instead of guessing, and safely abstains when requested information is absent from the repository.
 
----
+![image alt](https://github.com/surashreechakraborty04/Northstar-Knowledge-Assistant/blob/012145757951e4f5e5fbe1985b440000b07437a4/Screenshot%20(3).png)
 
 ## Key Features
 
